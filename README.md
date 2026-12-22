@@ -1,6 +1,8 @@
 # Cockpit Triathlon · site de présentation
 
 Page de présentation avec liste d'attente (cockpit à 15 €/mois, coaching + cockpit à 79 €/mois, 10 places).
+En ligne : https://cockpit-triathlon.vercel.app
+
 Next.js 15, aucune dépendance en dehors de Next et React. Pas de cookie, pas de mesure d'audience.
 
 ## Mettre en ligne sur Vercel (10 minutes)
@@ -22,7 +24,7 @@ Chaque `git push` sur `main` remet ensuite le site en ligne tout seul.
 ## Lire la liste d'attente
 
 ```bash
-curl -H "Authorization: Bearer TON_ADMIN_TOKEN" https://ton-site.vercel.app/api/inscription
+curl -H "Authorization: Bearer TON_ADMIN_TOKEN" https://cockpit-triathlon.vercel.app/api/inscription
 ```
 
 Pour un fichier tableur : ajouter `?format=csv` à l'adresse. Le plus simple reste la console Upstash
