@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Cockpit Triathlon",
     description: "Ton entraînement de triathlon en une phrase chaque matin.",
-    images: ["/captures/auj.webp"],
+    images: ["/captures/auj-v2.webp"],
     locale: "fr_FR",
     type: "website",
   },

@@ -83,7 +83,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 .points p:last-child { color: var(--mu); }
 
 .gallery { padding: 24px 0 72px; }
-.gallery .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.gallery .row { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: 40px; align-items: start; }
 .gallery figure { display: flex; flex-direction: column; gap: 12px; }
 .gallery figcaption { text-align: center; color: var(--mu); font-size: 14px; }
 .gallery .phone { border-width: 6px; border-radius: 30px; }
@@ -153,8 +153,7 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
   .hero { grid-template-columns: 1fr; padding-top: 44px; text-align: left; }
   .hero h1 { font-size: 42px; }
   .points { grid-template-columns: 1fr; }
-  .gallery .row { grid-template-columns: repeat(4, 70vw); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
-  .gallery figure { scroll-snap-align: center; }
+  .gallery .row { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr; }
   .sec { font-size: 26px; }
   .inscription, .honnete { padding: 26px 20px; }

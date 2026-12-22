@@ -38,5 +38,5 @@ npm test        # validation du formulaire
 npm run dev
 ```
 
-Les captures de `public/captures/` viennent du vrai cockpit, alimenté par des **données fictives** :
+Les écrans de `public/captures/` montrent un **athlète fictif** :
 aucune donnée de santé réelle n'est publiée.

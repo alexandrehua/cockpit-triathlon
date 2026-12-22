@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { Inscription } from "./Inscription";
 
-function Phone({ src, alt, priority = false }: { src: string; alt: string; priority?: boolean }) {
+function Phone({ src, alt, w, h, priority = false }: { src: string; alt: string; w: number; h: number; priority?: boolean }) {
   return (
     <div className="phone">
-      <Image src={src} alt={alt} width={786} height={1318} priority={priority} sizes="(max-width: 720px) 70vw, 320px" />
+      <Image src={src} alt={alt} width={w} height={h} priority={priority} sizes="(max-width: 720px) 80vw, 340px" />
     </div>
   );
 }
@@ -13,7 +13,7 @@ const POINTS = [
   {
     k: "Le verdict du matin",
     t: "Une phrase, un chiffre.",
-    d: "« Récupération au vert. FC de repos 48. » Ta montre mesure, le cockpit conclut. Tu sais en trois secondes si tu fonces ou si tu lèves le pied.",
+    d: "« Récupération au vert. FC de repos 47. » Ta montre mesure, le cockpit conclut. Tu sais en trois secondes si tu fonces ou si tu lèves le pied.",
   },
   {
     k: "Des séances claires",
@@ -77,7 +77,7 @@ export default function Home() {
             </div>
             <p className="micro">Né de la préparation d&apos;un Ironman réel, utilisé chaque jour.</p>
           </div>
-          <Phone src="/captures/auj.webp" alt="Écran Aujourd'hui : phrase-verdict, sommeil, FC de repos, VFC et volume de la semaine" priority />
+          <Phone src="/captures/auj-v2.webp" w={1240} h={1902} alt="Écran Aujourd'hui : phrase-verdict, sommeil, FC de repos, VFC et volume de la semaine" priority />
         </section>
 
         <section className="points" aria-label="Ce que fait le cockpit">
@@ -93,12 +93,10 @@ export default function Home() {
         <section className="gallery" aria-label="Écrans du cockpit">
           <h2 className="sec">Tout ton entraînement, sur un écran de téléphone.</h2>
           <div className="row">
-            <figure><Phone src="/captures/semaine.webp" alt="Écran Semaine" /><figcaption>La semaine, séance par séance</figcaption></figure>
-            <figure><Phone src="/captures/seance.webp" alt="Détail d'une séance" /><figcaption>Chaque séance, étape par étape</figcaption></figure>
-            <figure><Phone src="/captures/recup.webp" alt="Écran Récupération" /><figcaption>Sommeil, VFC, FC de repos</figcaption></figure>
-            <figure><Phone src="/captures/objectifs.webp" alt="Écran Objectifs" /><figcaption>Le plan jusqu&apos;à la course</figcaption></figure>
+            <figure><Phone src="/captures/seance-v2.webp" w={1240} h={1312} alt="Détail d'une séance de fractionné, sur tapis et dehors" /><figcaption>Chaque séance : tapis, route, montre</figcaption></figure>
+            <figure><Phone src="/captures/recup-v2.webp" w={1240} h={1224} alt="Écran de récupération : séance ajustée après une mauvaise nuit" /><figcaption>Mauvaise nuit ? Le plan s&apos;adapte</figcaption></figure>
           </div>
-          <p className="micro center">Captures réalisées avec des données fictives.</p>
+          <p className="micro center">Écrans d'exemple, athlète fictif.</p>
         </section>
 
         <section className="honnete glass">
